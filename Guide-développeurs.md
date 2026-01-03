@@ -73,13 +73,13 @@ une méthode execute(...)
 
 Le fichier gift_parser.js :
 
-lit le contenu texte d’un fichier GIFT
+-lit le contenu texte d’un fichier GIFT
 
-extrait les catégories
+-extrait les catégories
 
-transforme les blocs en objets Question
+-transforme les blocs en objets Question
 
-remplit les champs :
+-remplit les champs :
 
 enonce
 
