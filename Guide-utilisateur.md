@@ -75,7 +75,7 @@ Génère une fiche de contact au format vCard 3.0 (RFC 2426) :
 
 
 
-**5. Simuler un examen **
+**5. Simuler un examen**
 
 Permet de simuler un examen à partir d’un fichier GIFT existant :
 
