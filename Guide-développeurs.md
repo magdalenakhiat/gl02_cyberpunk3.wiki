@@ -97,10 +97,6 @@ Les tests unitaires sont basés sur Jasmine.
 
 npm test
 
-- Couverture de code
-
-npm run coverage
-
 
 **Pistes d’évolution à moyen terme**
 
