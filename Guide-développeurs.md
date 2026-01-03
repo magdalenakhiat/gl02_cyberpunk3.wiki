@@ -20,7 +20,7 @@ gl02_cyberpunk3/
 │   ├── action/                   # Actions (menu + CLI)
 │   │   ├── Action.js
 │   │   ├── MenuAction.js
-│   │   ├── index.js              # Auto-découverte des actions
+│   │   ├── index.js            
 │   │   ├── examen.menu.action.js
 │   │   ├── file.action.js
 │   │   ├── profil.menu.action.js
@@ -28,7 +28,7 @@ gl02_cyberpunk3/
 │   │   ├── simuler.menu.action.js
 │   │   ├── vcard.menu.action.js
 │   │   └── visualiser.menu.action.js
-│   └── service/                  # Logique métier + services
+│   └── service/                  #  services
 │       ├── app.js
 │       ├── Examen.js
 │       ├── Question.js
