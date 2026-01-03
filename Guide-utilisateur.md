@@ -10,9 +10,7 @@ npm start
 L’application démarre alors en mode menu interactif.
 
 **Menu principal**
-========================================
-        CYBERPUNK CLI - Menu Principal
-========================================
+
 1. Créer un examen GIFT
 2. Visualiser une question
 3. Générer un profil d'examen
