@@ -1,10 +1,10 @@
 Cyberpunk CLI est un outil en ligne de commande permettant de créer, analyser et manipuler des examens au format GIFT.
 Il s’adresse principalement aux enseignants ou aux utilisateurs souhaitant gérer des banques de questions.
 
-**Installer les dépendances**
+**Installer les dépendances** :
 npm install
 
-**Lancer l’application**
+**Lancer l’application** :
 npm start
 
 L’application démarre alors en mode menu interactif.
