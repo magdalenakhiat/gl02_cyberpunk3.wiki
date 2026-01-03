@@ -17,11 +17,11 @@ L’application démarre alors en mode menu interactif.
 4. Générer ma fiche de contact (vCard)
 5. Simuler un examen
 6. Quitter
-========================================
+
 
 Description des fonctionnalités
 1. Créer un examen GIFT
-Cette fonctionnalité permet de créer un examen de manière interactive 👍 
+Cette fonctionnalité permet de créer un examen de manière interactive : 
 -saisie de l’énoncé, du type et des réponses pour chaque question
 -vérification de la conformité (15 à 20 questions, absence de doublons)
 -export de l’examen au format GIFT
