@@ -63,11 +63,11 @@ Les fichiers *.menu.action.js sont auto-découverts via action/index.js
 
 **Chaque action définit :**
 
-un id
+-un id
 
-un label
+-un label
 
-une méthode execute(...)
+-une méthode execute(...)
 
 **Parser GIFT**
 
@@ -81,11 +81,11 @@ Le fichier gift_parser.js :
 
 -remplit les champs :
 
-enonce
+* enonce
 
-type
+* type
 
-reponses
+* reponses
 
 reponsesCorrectes
 
