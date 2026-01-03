@@ -5,6 +5,7 @@ Il s’adresse principalement aux enseignants ou aux utilisateurs souhaitant gé
 npm install
 
 **Lancer l’application** :
+
 npm start
 
 L’application démarre alors en mode menu interactif.
@@ -66,6 +67,6 @@ mot_manquant : texte à trous (short answer)
 
 **Exemple d’utilisation**
 npm start
-→ Choisir 2 (Visualiser une question)
-→ Entrer : data/U3-p30-Reading.gift
-→ Entrer l’ID : 1
+-Choisir 2 (Visualiser une question)
+-Entrer : data/U3-p30-Reading.gift
+-Entrer l’ID : 1
