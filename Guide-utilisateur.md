@@ -23,7 +23,7 @@ L’application démarre alors en mode menu interactif.
 
 **Description des fonctionnalités**
 
-1. Créer un examen GIFT
+**1. Créer un examen GIFT**
 
 Cette fonctionnalité permet de créer un examen de manière interactive : 
 
@@ -35,7 +35,7 @@ Cette fonctionnalité permet de créer un examen de manière interactive :
 
 
 
-2. Visualiser une question
+**2. Visualiser une question**
 
 Permet de charger un fichier GIFT existant et d’afficher une question précise :
 
@@ -47,7 +47,7 @@ Permet de charger un fichier GIFT existant et d’afficher une question précise
 
 
 
-3. Générer un profil d’exame
+**3. Générer un profil d’exame**
 
 Analyse un examen GIFT et produit un profil statistique :
 
@@ -61,7 +61,7 @@ Analyse un examen GIFT et produit un profil statistique :
 
 
 
-4. Générer une fiche de contact (vCard)
+**4. Générer une fiche de contact (vCard)**
 
 Génère une fiche de contact au format vCard 3.0 (RFC 2426) :
 
@@ -75,7 +75,7 @@ Génère une fiche de contact au format vCard 3.0 (RFC 2426) :
 
 
 
-5. Simuler un examen 
+**5. Simuler un examen **
 
 Permet de simuler un examen à partir d’un fichier GIFT existant :
 
@@ -91,7 +91,7 @@ Permet de simuler un examen à partir d’un fichier GIFT existant :
 
 
 
-6. Quitter :
+**6. Quitter :**
 
 Ferme l’application.
 
@@ -107,6 +107,7 @@ mot_manquant : texte à trous (short answer)
 
 
 **Exemple d’utilisation**
+
 npm start
 
 -Choisir 2 (Visualiser une question)
