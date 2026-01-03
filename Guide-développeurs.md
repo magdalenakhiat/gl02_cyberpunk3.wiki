@@ -13,32 +13,45 @@ Le projet est organisé autour de :
 
 **Structure du projet**
 ```text
-gl02_cyberpunk/
+gl02_cyberpunk3/
+├── data/                         # Fichiers GIFT de test
+├── docs/                         # Documentation (plan de test, etc.)
 ├── src/
-│   ├── app.js
-│   ├── menu.js
-│   ├── Examen.js
-│   ├── Question.js
-│   ├── User.js
-│   ├── gift_parser.js
-│   ├── writeGift.js
-│   ├── action/
+│   ├── action/                   # Actions (menu + CLI)
 │   │   ├── Action.js
 │   │   ├── MenuAction.js
-│   │   ├── index.js
+│   │   ├── index.js              # Auto-découverte des actions
 │   │   ├── examen.menu.action.js
-│   │   ├── visualiser.menu.action.js
+│   │   ├── file.action.js
 │   │   ├── profil.menu.action.js
-│   │   ├── vcard.menu.action.js
+│   │   ├── quitter.menu.action.js
 │   │   ├── simuler.menu.action.js
-│   │   └── quitter.menu.action.js
-│   └── service/
-│       ├── io_service.js
-│       └── gift_io_service.js
-├── data/
-├── test/specs/
+│   │   ├── vcard.menu.action.js
+│   │   └── visualiser.menu.action.js
+│   └── service/                  # Logique métier + services
+│       ├── app.js
+│       ├── Examen.js
+│       ├── Question.js
+│       ├── User.js
+│       ├── gift_parser.js
+│       ├── menu.js
+│       └── writeGift.js
+├── test/
+│   └── specs/                    # Tests unitaires (Jasmine)
+│       ├── services/
+│       ├── helpers/
+│       ├── support/
+│       ├── Examen_spec.js
+│       ├── Question_spec.js
+│       ├── User_spec.js
+│       ├── gift_parser.spec.js
+│       ├── vcard_menu_action_spec.js
+│       └── writeGift_spec.js
+├── .gitignore
 ├── package.json
+├── package-lock.json
 └── README.md
+
 ```
 **Fonctionnement des actions**
 
@@ -87,8 +100,6 @@ npm test
 - Couverture de code
 
 npm run coverage
-
--Organisation des tests
 
 
 **Pistes d’évolution à moyen terme**
