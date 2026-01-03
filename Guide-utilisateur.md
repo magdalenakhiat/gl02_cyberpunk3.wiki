@@ -34,6 +34,7 @@ Cette fonctionnalité permet de créer un examen de manière interactive :
 -export de l’examen au format GIFT
 
 
+
 2. Visualiser une question
 
 Permet de charger un fichier GIFT existant et d’afficher une question précise :
@@ -43,6 +44,7 @@ Permet de charger un fichier GIFT existant et d’afficher une question précise
 -sélection d’une question par son identifiant (1 à N)
 
 -affichage du type, de l’énoncé, des réponses et des réponses correctes
+
 
 
 3. Générer un profil d’exame
@@ -58,6 +60,7 @@ Analyse un examen GIFT et produit un profil statistique :
 -vérification de la conformité de l’examen
 
 
+
 4. Générer une fiche de contact (vCard)
 
 Génère une fiche de contact au format vCard 3.0 (RFC 2426) :
@@ -69,6 +72,7 @@ Génère une fiche de contact au format vCard 3.0 (RFC 2426) :
 -validation des données saisies
 
 -export au format .vcf
+
 
 
 5. Simuler un examen 
@@ -86,7 +90,8 @@ Permet de simuler un examen à partir d’un fichier GIFT existant :
 - calcul d’un score final
 
 
-5. Quitter :
+
+6. Quitter :
 
 Ferme l’application.
 
