@@ -5,34 +5,41 @@ Il décrit l’architecture du projet, l’organisation du code et les pistes d�
 
 Le projet est organisé autour de :
 
-une interface CLI interactive
+-une interface CLI interactive
 
-des actions modulaires
+-des actions modulaires
 
-une séparation claire entre logique métier, I/O et interface utilisateur
+-une séparation claire entre logique métier, I/O et interface utilisateur
 
-Structure du projet
+**Structure du projet**
+```text
 gl02_cyberpunk/
 ├── src/
-│   ├── app.js              # Point d’entrée CLI (Caporal)
-│   ├── menu.js             # Menu interactif principal
-│   ├── Examen.js           # Modèle Examen
-│   ├── Question.js         # Modèle Question
-│   ├── User.js             # Modèle Utilisateur
-│   ├── gift_parser.js      # Parser GIFT
-│   ├── writeGift.js        # Export GIFT
+│   ├── app.js
+│   ├── menu.js
+│   ├── Examen.js
+│   ├── Question.js
+│   ├── User.js
+│   ├── gift_parser.js
+│   ├── writeGift.js
 │   ├── action/
-│   │   ├── Action.js              # Classe de base CLI
-│   │   ├── MenuAction.js          # Classe de base des menus
-│   │   ├── index.js               # Auto-découverte des actions
-│   │   ├── *.menu.action.js       # Actions du menu
+│   │   ├── Action.js
+│   │   ├── MenuAction.js
+│   │   ├── index.js
+│   │   ├── examen.menu.action.js
+│   │   ├── visualiser.menu.action.js
+│   │   ├── profil.menu.action.js
+│   │   ├── vcard.menu.action.js
+│   │   ├── simuler.menu.action.js
+│   │   └── quitter.menu.action.js
 │   └── service/
-│       ├── io_service.js           # Service IO générique
-│       └── gift_io_service.js      # IO spécifique GIFT
-├── data/                            # Fichiers GIFT de test
-├── test/specs/                      # Tests unitaires
+│       ├── io_service.js
+│       └── gift_io_service.js
+├── data/
+├── test/specs/
+├── package.json
 └── README.md
-
+```
 **Fonctionnement des actions**
 
 Les actions CLI héritent de Action
@@ -49,7 +56,7 @@ un label
 
 une méthode execute(...)
 
-Parser GIFT
+**Parser GIFT**
 
 Le fichier gift_parser.js :
 
@@ -73,21 +80,16 @@ reponsesCorrectes
 
 Les tests unitaires sont basés sur Jasmine.
 
-Lancer les tests
+-Lancer les tests
+
 npm test
 
-Couverture de code
+- Couverture de code
+
 npm run coverage
 
-Organisation des tests
-test/specs/
-├── Examen_spec.js
-├── Question_spec.js
-├── User_spec.js
-├── gift_parser.spec.js
-├── writeGift_spec.js
-├── vcard_menu_action_spec.js
-└── services/
+-Organisation des tests
+
 
 **Pistes d’évolution à moyen terme**
 
@@ -96,6 +98,6 @@ possibilité de charger un examen pour ajouter/supprimer des questions
 possibilité de se connecter à son profil à l'aide d'une authentification
 amélioration de la gestion des erreurs et des messages utilisateur
 
-Plan de test
+**Plan de test**
 
 Le plan de test et les résultats sont disponibles dans la page Plan de Test et Cahier de Recette
